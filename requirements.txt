@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+lifelines
+statsmodels
+matplotlib
+seaborn
+shap
+joblib
+tqdm
+jupyter
